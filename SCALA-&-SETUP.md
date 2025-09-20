@@ -11,3 +11,4 @@
 
 REPL : Toma un solo input , lo evalua y devuelve un resultado.
 
+TAMBIEN PODEMOS USAR : ANACONDA + JUPYTER NOTEBOOKS COMO EN CLASE SE INDICA
