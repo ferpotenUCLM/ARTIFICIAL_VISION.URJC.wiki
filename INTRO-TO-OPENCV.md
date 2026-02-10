@@ -19,6 +19,9 @@ EN IMAGENES BINARIAS EL PIXEL ES [0,1] (O [0,255]). BLANCO O NEGRO .
 EN 16 BITS EL VALOR DE PIXELES DE IMAGENES VA DESDE 0 A 655345 (2^16) .
 <img width="1200" height="630" alt="image" src="https://github.com/user-attachments/assets/f585938f-09a8-4747-9fbb-10ab1f6ebc21" />
 <img width="570" height="320" alt="image" src="https://github.com/user-attachments/assets/528f0262-0284-47ca-b4c4-5c7d35c48b6f" />
+EJEMPLO DE VALORES : [0-255] 8BIT
+<img width="821" height="442" alt="image" src="https://github.com/user-attachments/assets/73fb98b3-78ad-464f-9317-0b06817d8691" />
+
 
 
 
