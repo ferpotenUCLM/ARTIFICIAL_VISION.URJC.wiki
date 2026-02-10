@@ -2,7 +2,8 @@
 <img width="628" height="440" alt="image" src="https://github.com/user-attachments/assets/9839202c-b95c-4df6-afea-50625f20273e" />
 <img width="927" height="467" alt="image" src="https://github.com/user-attachments/assets/b9746872-0286-401b-a893-434b0603aead" />
 3 CHANNELS :
-<img width="1758" height="905" alt="image" src="https://github.com/user-attachments/assets/a61a1dda-cbd0-4904-9c50-ba4c4b62995b" />
+<img width="1760" height="905" alt="image" src="https://github.com/user-attachments/assets/713faa70-14aa-48ad-a830-f15d5392aebe" />
+
 
  RGB
 COMO SE COMPONE UNA IMAGEN : PIXELES
